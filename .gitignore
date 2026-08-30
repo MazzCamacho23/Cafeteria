@@ -1,0 +1,19 @@
+# Archivos de entorno (variables secretas, API keys, etc.)
+.env
+.env.local
+.env.*.local
+
+# Dependencias (backend, frontend y raíz si existiera)
+node_modules/
+la-taza-bike-backend/node_modules/
+la-taza-bike-app/node_modules/
+
+# Builds y temporales de Frontend / Mobile
+/dist/
+.expo/
+.expo-shared/
+
+# Logs de paquetes
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
